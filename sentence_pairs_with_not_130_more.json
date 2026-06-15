@@ -1,0 +1,782 @@
+[
+    {
+        "so": "He sharpened his pencil, so he was able to finish the sketch.",
+        "yet": "He sharpened his pencil, yet he was unable to finish the sketch.",
+        "notso": "He did not sharpen his pencil, so he was unable to finish the sketch.",
+        "notyet": "He did not sharpen his pencil, yet he was able to finish the sketch."
+    },
+    {
+        "so": "They watered the garden, so they were able to grow fresh vegetables.",
+        "yet": "They watered the garden, yet they were unable to grow fresh vegetables.",
+        "notso": "They did not water the garden, so they were unable to grow fresh vegetables.",
+        "notyet": "They did not water the garden, yet they were able to grow fresh vegetables."
+    },
+    {
+        "so": "She set the alarm clock, so she was able to wake up early.",
+        "yet": "She set the alarm clock, yet she was unable to wake up early.",
+        "notso": "She did not set the alarm clock, so she was unable to wake up early.",
+        "notyet": "She did not set the alarm clock, yet she was able to wake up early."
+    },
+    {
+        "so": "I packed my lunch yesterday, so I was able to eat during the break.",
+        "yet": "I packed my lunch yesterday, yet I was unable to eat during the break.",
+        "notso": "I did not pack my lunch yesterday, so I was unable to eat during the break.",
+        "notyet": "I did not pack my lunch yesterday, yet I was able to eat during the break."
+    },
+    {
+        "so": "We locked the doors securely, so we were able to sleep peacefully.",
+        "yet": "We locked the doors securely, yet we were unable to sleep peacefully.",
+        "notso": "We did not lock the doors securely, so we were unable to sleep peacefully.",
+        "notyet": "We did not lock the doors securely, yet we were able to sleep peacefully."
+    },
+    {
+        "so": "He charged the laptop fully, so he was able to work on the train.",
+        "yet": "He charged the laptop fully, yet he was unable to work on the train.",
+        "notso": "He did not charge the laptop fully, so he was unable to work on the train.",
+        "notyet": "He did not charge the laptop fully, yet he was able to work on the train."
+    },
+    {
+        "so": "She memorized the speech, so she was able to deliver it smoothly.",
+        "yet": "She memorized the speech, yet she was unable to deliver it smoothly.",
+        "notso": "She did not memorize the speech, so she was unable to deliver it smoothly.",
+        "notyet": "She did not memorize the speech, yet she was able to deliver it smoothly."
+    },
+    {
+        "so": "They updated the software, so they were able to fix the glitches.",
+        "yet": "They updated the software, yet they were unable to fix the glitches.",
+        "notso": "They did not update the software, so they were unable to fix the glitches.",
+        "notyet": "They did not update the software, yet they were able to fix the glitches."
+    },
+    {
+        "so": "I saved the document twice, so I was able to recover the file later.",
+        "yet": "I saved the document twice, yet I was unable to recover the file later.",
+        "notso": "I did not save the document twice, so I was unable to recover the file later.",
+        "notyet": "I did not save the document twice, yet I was able to recover the file later."
+    },
+    {
+        "so": "He fueled the car yesterday, so he was able to drive to the coast.",
+        "yet": "He fueled the car yesterday, yet he was unable to drive to the coast.",
+        "notso": "He did not fuel the car yesterday, so he was unable to drive to the coast.",
+        "notyet": "He did not fuel the car yesterday, yet he was able to drive to the coast."
+    },
+    {
+        "so": "We studied the map well, so we were able to find the hidden cave.",
+        "yet": "We studied the map well, yet we were unable to find the hidden cave.",
+        "notso": "We did not study the map well, so we were unable to find the hidden cave.",
+        "notyet": "We did not study the map well, yet we were able to find the hidden cave."
+    },
+    {
+        "so": "The actor rehearsed lines daily, so he was able to perform flawlessly.",
+        "yet": "The actor rehearsed lines daily, yet he was unable to perform flawlessly.",
+        "notso": "The actor did not rehearse lines daily, so he was unable to perform flawlessly.",
+        "notyet": "The actor did not rehearse lines daily, yet he was able to perform flawlessly."
+    },
+    {
+        "so": "The teacher explained it twice, so the students were able to grasp it.",
+        "yet": "The teacher explained it twice, yet the students were unable to grasp it.",
+        "notso": "The teacher did not explain it twice, so the students were unable to grasp it.",
+        "notyet": "The teacher did not explain it twice, yet the students were able to grasp it."
+    },
+    {
+        "so": "She stretched before running, so she was able to avoid sore muscles.",
+        "yet": "She stretched before running, yet she was unable to avoid sore muscles.",
+        "notso": "She did not stretch before running, so she was unable to avoid sore muscles.",
+        "notyet": "She did not stretch before running, yet she was able to avoid sore muscles."
+    },
+    {
+        "so": "The sailor checked the compass, so he was able to stay on course.",
+        "yet": "The sailor checked the compass, yet he was unable to stay on course.",
+        "notso": "The sailor did not check the compass, so he was unable to stay on course.",
+        "notyet": "The sailor did not check the compass, yet he was able to stay on course."
+    },
+    {
+        "so": "They installed new lights, so they were able to see the street clearly.",
+        "yet": "They installed new lights, yet they were unable to see the street clearly.",
+        "notso": "They did not install new lights, so they were unable to see the street clearly.",
+        "notyet": "They did not install new lights, yet they were able to see the street clearly."
+    },
+    {
+        "so": "He repaired his glasses, so he was able to read the fine print.",
+        "yet": "He repaired his glasses, yet he was unable to read the fine print.",
+        "notso": "He did not repair his glasses, so he was unable to read the fine print.",
+        "notyet": "He did not repair his glasses, yet he was able to read the fine print."
+    },
+    {
+        "so": "She cleaned her brushes, so she was able to paint with bright colors.",
+        "yet": "She cleaned her brushes, yet she was unable to paint with bright colors.",
+        "notso": "She did not clean her brushes, so she was unable to paint with bright colors.",
+        "notyet": "She did not clean her brushes, yet she was able to paint with bright colors."
+    },
+    {
+        "so": "The driver studied the signs, so he was able to avoid wrong turns.",
+        "yet": "The driver studied the signs, yet he was unable to avoid wrong turns.",
+        "notso": "The driver did not study the signs, so he was unable to avoid wrong turns.",
+        "notyet": "The driver did not study the signs, yet he was able to avoid wrong turns."
+    },
+    {
+        "so": "We carried extra batteries, so we were able to use the flashlight.",
+        "yet": "We carried extra batteries, yet we were unable to use the flashlight.",
+        "notso": "We did not carry extra batteries, so we were unable to use the flashlight.",
+        "notyet": "We did not carry extra batteries, yet we were able to use the flashlight."
+    },
+    {
+        "so": "He polished his shoes today, so he was able to attend the ceremony.",
+        "yet": "He polished his shoes today, yet he was unable to attend the ceremony.",
+        "notso": "He did not polish his shoes today, so he was unable to attend the ceremony.",
+        "notyet": "He did not polish his shoes today, yet he was able to attend the ceremony."
+    },
+    {
+        "so": "They checked the tickets early, so they were able to board the plane.",
+        "yet": "They checked the tickets early, yet they were unable to board the plane.",
+        "notso": "They did not check the tickets early, so they were unable to board the plane.",
+        "notyet": "They did not check the tickets early, yet they were able to board the plane."
+    },
+    {
+        "so": "She wore the safety gear, so she was able to climb the mountain.",
+        "yet": "She wore the safety gear, yet she was unable to climb the mountain.",
+        "notso": "She did not wear the safety gear, so she was unable to climb the mountain.",
+        "notyet": "She did not wear the safety gear, yet she was able to climb the mountain."
+    },
+    {
+        "so": "I charged my phone fully, so I was able to call my parents later.",
+        "yet": "I charged my phone fully, yet I was unable to call my parents later.",
+        "notso": "I did not charge my phone fully, so I was unable to call my parents later.",
+        "notyet": "I did not charge my phone fully, yet I was able to call my parents later."
+    },
+    {
+        "so": "The author revised the draft, so she was able to publish the book.",
+        "yet": "The author revised the draft, yet she was unable to publish the book.",
+        "notso": "The author did not revise the draft, so she was unable to publish the book.",
+        "notyet": "The author did not revise the draft, yet she was able to publish the book."
+    },
+    {
+        "so": "We packed our raincoats, so we were able to walk despite the storm.",
+        "yet": "We packed our raincoats, yet we were unable to walk despite the storm.",
+        "notso": "We did not pack our raincoats, so we were unable to walk despite the storm.",
+        "notyet": "We did not pack our raincoats, yet we were able to walk despite the storm."
+    },
+    {
+        "so": "He washed the dishes early, so he was able to rest in the evening.",
+        "yet": "He washed the dishes early, yet he was unable to rest in the evening.",
+        "notso": "He did not wash the dishes early, so he was unable to rest in the evening.",
+        "notyet": "He did not wash the dishes early, yet he was able to rest in the evening."
+    },
+    {
+        "so": "She turned off the oven, so she was able to avoid burning the food.",
+        "yet": "She turned off the oven, yet she was unable to avoid burning the food.",
+        "notso": "She did not turn off the oven, so she was unable to avoid burning the food.",
+        "notyet": "She did not turn off the oven, yet she was able to avoid burning the food."
+    },
+    {
+        "so": "They wore warm coats, so they were able to enjoy the snowy day.",
+        "yet": "They wore warm coats, yet they were unable to enjoy the snowy day.",
+        "notso": "They did not wear warm coats, so they were unable to enjoy the snowy day.",
+        "notyet": "They did not wear warm coats, yet they were able to enjoy the snowy day."
+    },
+    {
+        "so": "He studied the formula, so he was able to solve the equation.",
+        "yet": "He studied the formula, yet he was unable to solve the equation.",
+        "notso": "He did not study the formula, so he was unable to solve the equation.",
+        "notyet": "He did not study the formula, yet he was able to solve the equation."
+    },
+    {
+        "so": "We rehearsed the dance steps, so we were able to perform on stage.",
+        "yet": "We rehearsed the dance steps, yet we were unable to perform on stage.",
+        "notso": "We did not rehearse the dance steps, so we were unable to perform on stage.",
+        "notyet": "We did not rehearse the dance steps, yet we were able to perform on stage."
+    },
+    {
+        "so": "She checked the recipe twice, so she was able to bake the cake well.",
+        "yet": "She checked the recipe twice, yet she was unable to bake the cake well.",
+        "notso": "She did not check the recipe twice, so she was unable to bake the cake well.",
+        "notyet": "She did not check the recipe twice, yet she was able to bake the cake well."
+    },
+    {
+        "so": "The guard locked the gates, so he was able to secure the property.",
+        "yet": "The guard locked the gates, yet he was unable to secure the property.",
+        "notso": "The guard did not lock the gates, so he was unable to secure the property.",
+        "notyet": "The guard did not lock the gates, yet he was able to secure the property."
+    },
+    {
+        "so": "The scientist wore gloves, so she was able to handle the samples safely.",
+        "yet": "The scientist wore gloves, yet she was unable to handle the samples safely.",
+        "notso": "The scientist did not wear gloves, so she was unable to handle the samples safely.",
+        "notyet": "The scientist did not wear gloves, yet she was able to handle the samples safely."
+    },
+    {
+        "so": "He cleaned the glasses well, so he was able to see the stars clearly.",
+        "yet": "He cleaned the glasses well, yet he was unable to see the stars clearly.",
+        "notso": "He did not clean the glasses well, so he was unable to see the stars clearly.",
+        "notyet": "He did not clean the glasses well, yet he was able to see the stars clearly."
+    },
+    {
+        "so": "We checked the fuel tank, so we were able to complete the trip.",
+        "yet": "We checked the fuel tank, yet we were unable to complete the trip.",
+        "notso": "We did not check the fuel tank, so we were unable to complete the trip.",
+        "notyet": "We did not check the fuel tank, yet we were able to complete the trip."
+    },
+    {
+        "so": "She washed the fruit carefully, so she was able to eat it safely.",
+        "yet": "She washed the fruit carefully, yet she was unable to eat it safely.",
+        "notso": "She did not wash the fruit carefully, so she was unable to eat it safely.",
+        "notyet": "She did not wash the fruit carefully, yet she was able to eat it safely."
+    },
+    {
+        "so": "They repaired the bridge quickly, so they were able to reopen the road.",
+        "yet": "They repaired the bridge quickly, yet they were unable to reopen the road.",
+        "notso": "They did not repair the bridge quickly, so they were unable to reopen the road.",
+        "notyet": "They did not repair the bridge quickly, yet they were able to reopen the road."
+    },
+    {
+        "so": "The farmer watered the crops, so he was able to harvest in time.",
+        "yet": "The farmer watered the crops, yet he was unable to harvest in time.",
+        "notso": "The farmer did not water the crops, so he was unable to harvest in time.",
+        "notyet": "The farmer did not water the crops, yet he was able to harvest in time."
+    },
+    {
+        "so": "The doctor prescribed medicine, so the patient was able to recover fast.",
+        "yet": "The doctor prescribed medicine, yet the patient was unable to recover fast.",
+        "notso": "The doctor did not prescribe medicine, so the patient was unable to recover fast.",
+        "notyet": "The doctor did not prescribe medicine, yet the patient was able to recover fast."
+    },
+    {
+        "so": "He built a strong fire, so he was able to stay warm at night.",
+        "yet": "He built a strong fire, yet he was unable to stay warm at night.",
+        "notso": "He did not build a strong fire, so he was unable to stay warm at night.",
+        "notyet": "He did not build a strong fire, yet he was able to stay warm at night."
+    },
+    {
+        "so": "She booked the hotel early, so she was able to get a better rate.",
+        "yet": "She booked the hotel early, yet she was unable to get a better rate.",
+        "notso": "She did not book the hotel early, so she was unable to get a better rate.",
+        "notyet": "She did not book the hotel early, yet she was able to get a better rate."
+    },
+    {
+        "so": "They cleaned the windows well, so they were able to enjoy the view.",
+        "yet": "They cleaned the windows well, yet they were unable to enjoy the view.",
+        "notso": "They did not clean the windows well, so they were unable to enjoy the view.",
+        "notyet": "They did not clean the windows well, yet they were able to enjoy the view."
+    },
+    {
+        "so": "The soldier wore armor, so he was able to survive the attack.",
+        "yet": "The soldier wore armor, yet he was unable to survive the attack.",
+        "notso": "The soldier did not wear armor, so he was unable to survive the attack.",
+        "notyet": "The soldier did not wear armor, yet he was able to survive the attack."
+    },
+    {
+        "so": "The student revised daily, so she was able to ace the exam.",
+        "yet": "The student revised daily, yet she was unable to ace the exam.",
+        "notso": "The student did not revise daily, so she was unable to ace the exam.",
+        "notyet": "The student did not revise daily, yet she was able to ace the exam."
+    },
+    {
+    	"so": "She packed her umbrella, so she was able to stay dry in the storm.",
+    	"yet": "She packed her umbrella, yet she was unable to stay dry in the storm.",
+    	"notso": "She did not pack her umbrella, so she was unable to stay dry in the storm.",
+    	"notyet": "She did not pack her umbrella, yet she was able to stay dry in the storm."
+    },
+   {
+    	"so": "He trained his voice daily, so he was able to sing the opera well.",
+    	"yet": "He trained his voice daily, yet he was unable to sing the opera well.",
+    	"notso": "He did not train his voice daily, so he was unable to sing the opera well.",
+    	"notyet": "He did not train his voice daily, yet he was able to sing the opera well."
+   },
+   {
+    	"so": "They charged their devices, so they were able to stream the movie.",
+    	"yet": "They charged their devices, yet they were unable to stream the movie.",
+    	"notso": "They did not charge their devices, so they were unable to stream the movie.",
+    	"notyet": "They did not charge their devices, yet they were able to stream the movie."
+   },
+   {
+    	"so": "I watered the plants today, so they were able to survive the heat.",
+    	"yet": "I watered the plants today, yet they were unable to survive the heat.",
+    	"notso": "I did not water the plants today, so they were unable to survive the heat.",
+    	"notyet": "I did not water the plants today, yet they were able to survive the heat."
+   },
+   {
+    	"so": "We tightened the bolts firmly, so we were able to fix the loose chair.",
+    	"yet": "We tightened the bolts firmly, yet we were unable to fix the loose chair.",
+    	"notso": "We did not tighten the bolts firmly, so we were unable to fix the loose chair.",
+    	"notyet": "We did not tighten the bolts firmly, yet we were able to fix the loose chair."
+   },
+  {
+    "so": "The student studied the notes, so she was able to pass the tough exam.",
+    "yet": "The student studied the notes, yet she was unable to pass the tough exam.",
+    "notso": "The student did not study the notes, so she was unable to pass the tough exam.",
+    "notyet": "The student did not study the notes, yet she was able to pass the tough exam."
+  },
+  {
+    "so": "The driver checked the brakes, so he was able to stop the car safely.",
+    "yet": "The driver checked the brakes, yet he was unable to stop the car safely.",
+    "notso": "The driver did not check the brakes, so he was unable to stop the car safely.",
+    "notyet": "The driver did not check the brakes, yet he was able to stop the car safely."
+  },
+  {
+    "so": "The singer warmed her voice, so she was able to reach every high note.",
+    "yet": "The singer warmed her voice, yet she was unable to reach every high note.",
+    "notso": "The singer did not warm her voice, so she was unable to reach every high note.",
+    "notyet": "The singer did not warm her voice, yet she was able to reach every high note."
+  },
+  {
+    "so": "The scientist ran more trials, so they were able to confirm the theory.",
+    "yet": "The scientist ran more trials, yet they were unable to confirm the theory.",
+    "notso": "The scientist did not run more trials, so they were unable to confirm the theory.",
+    "notyet": "The scientist did not run more trials, yet they were able to confirm the theory."
+  },
+  {
+    "so": "The runner stretched her legs, so she was able to finish the race strong.",
+    "yet": "The runner stretched her legs, yet she was unable to finish the race strong.",
+    "notso": "The runner did not stretch her legs, so she was unable to finish the race strong.",
+    "notyet": "The runner did not stretch her legs, yet she was able to finish the race strong."
+  },
+  {
+  "so": "The teacher explained again, so we were able to grasp the formula.",
+  "yet": "The teacher explained again, yet we were unable to grasp the formula.",
+  "notso": "The teacher did not explain again, so we were unable to grasp the formula.",
+  "notyet": "The teacher did not explain again, yet we were able to grasp the formula."
+ },
+ {
+  "so": "He wore safety goggles, so he was able to avoid an eye injury.",
+  "yet": "He wore safety goggles, yet he was unable to avoid an eye injury.",
+  "notso": "He did not wear safety goggles, so he was unable to avoid an eye injury.",
+  "notyet": "He did not wear safety goggles, yet he was able to avoid an eye injury."
+ },
+ { 
+  "so": "They charged the laptop, so they were able to finish the report.",
+  "yet": "They charged the laptop, yet they were unable to finish the report.",
+  "notso": "They did not charge the laptop, so they were unable to finish the report.",
+  "notyet": "They did not charge the laptop, yet they were able to finish the report."
+ },
+ { 
+  "so": "We practiced our lines, so we were able to act without mistakes.",
+  "yet": "We practiced our lines, yet we were unable to act without mistakes.",
+  "notso": "We did not practice our lines, so we were unable to act without mistakes.",
+  "notyet": "We did not practice our lines, yet we were able to act without mistakes."
+ },
+ {
+  "so": "I locked the front door, so I was able to keep the house secure.",
+  "yet": "I locked the front door, yet I was unable to keep the house secure.",
+  "notso": "I did not lock the front door, so I was unable to keep the house secure.",
+  "notyet": "I did not lock the front door, yet I was able to keep the house secure."
+ },
+ {
+  "so": "She carried extra cash, so she was able to pay for the ticket.",
+  "yet": "She carried extra cash, yet she was unable to pay for the ticket.",
+  "notso": "She did not carry extra cash, so she was unable to pay for the ticket.",
+  "notyet": "She did not carry extra cash, yet she was able to pay for the ticket."
+ },
+ {
+  "so": "The coach gave clear tips, so the team was able to win the match.",
+  "yet": "The coach gave clear tips, yet the team was unable to win the match.",
+  "notso": "The coach did not give clear tips, so the team was unable to win the match.",
+  "notyet": "The coach did not give clear tips, yet the team was able to win the match."
+ },
+ { 
+  "so": "He polished his shoes, so he was able to impress the interviewers.",
+  "yet": "He polished his shoes, yet he was unable to impress the interviewers.",
+  "notso": "He did not polish his shoes, so he was unable to impress the interviewers.",
+  "notyet": "He did not polish his shoes, yet he was able to impress the interviewers."
+},
+{
+  "so": "We mapped the route well, so we were able to reach the town faster.",
+  "yet": "We mapped the route well, yet we were unable to reach the town faster.",
+  "notso": "We did not map the route well, so we were unable to reach the town faster.",
+  "notyet": "We did not map the route well, yet we were able to reach the town faster."
+},
+{
+  "so": "She printed the slides, so she was able to present with confidence.",
+  "yet": "She printed the slides, yet she was unable to present with confidence.",
+  "notso": "She did not print the slides, so she was unable to present with confidence.",
+  "notyet": "She did not print the slides, yet she was able to present with confidence."
+},
+{
+  "so": "They fueled the truck, so they were able to complete the delivery.",
+  "yet": "They fueled the truck, yet they were unable to complete the delivery.",
+  "notso": "They did not fuel the truck, so they were unable to complete the delivery.",
+  "notyet": "They did not fuel the truck, yet they were able to complete the delivery."
+},
+{
+  "so": "I charged my phone, so I was able to call during the long trip.",
+  "yet": "I charged my phone, yet I was unable to call during the long trip.",
+  "notso": "I did not charge my phone, so I was unable to call during the long trip.",
+  "notyet": "I did not charge my phone, yet I was able to call during the long trip."
+},
+{
+  "so": "The singer warmed up, so she was able to hit the high notes.",
+  "yet": "The singer warmed up, yet she was unable to hit the high notes.",
+  "notso": "The singer did not warm up, so she was unable to hit the high notes.",
+  "notyet": "The singer did not warm up, yet she was able to hit the high notes."
+},
+{
+  "so": "He wrote clear notes, so he was able to revise before the test.",
+  "yet": "He wrote clear notes, yet he was unable to revise before the test.",
+  "notso": "He did not write clear notes, so he was unable to revise before the test.",
+  "notyet": "He did not write clear notes, yet he was able to revise before the test."
+},
+{
+  "so": "They trained the puppy, so it was able to obey every command.",
+  "yet": "They trained the puppy, yet it was unable to obey every command.",
+  "notso": "They did not train the puppy, so it was unable to obey every command.",
+  "notyet": "They did not train the puppy, yet it was able to obey every command."
+},
+{
+  "so": "We wore warm coats, so we were able to walk outside in the snow.",
+  "yet": "We wore warm coats, yet we were unable to walk outside in the snow.",
+  "notso": "We did not wear warm coats, so we were unable to walk outside in the snow.",
+  "notyet": "We did not wear warm coats, yet we were able to walk outside in the snow."
+},
+{
+    "so": "He fixed the bicycle chain, so he was able to ride to school easily.",
+    "yet": "He fixed the bicycle chain, yet he was unable to ride to school easily.",
+    "notso": "He did not fix the bicycle chain, so he was unable to ride to school easily.",
+    "notyet": "He did not fix the bicycle chain, yet he was able to ride to school easily."
+  },
+  {
+    "so": "We checked the weather, so we were able to plan the picnic wisely.",
+    "yet": "We checked the weather, yet we were unable to plan the picnic wisely.",
+    "notso": "We did not check the weather, so we were unable to plan the picnic wisely.",
+    "notyet": "We did not check the weather, yet we were able to plan the picnic wisely."
+  },
+  {
+    "so": "They built strong walls, so they were able to protect the castle well.",
+    "yet": "They built strong walls, yet they were unable to protect the castle well.",
+    "notso": "They did not build strong walls, so they were unable to protect the castle well.",
+    "notyet": "They did not build strong walls, yet they were able to protect the castle well."
+  },
+  {
+    "so": "I saved the document, so I was able to recover it after the crash.",
+    "yet": "I saved the document, yet I was unable to recover it after the crash.",
+    "notso": "I did not save the document, so I was unable to recover it after the crash.",
+    "notyet": "I did not save the document, yet I was able to recover it after the crash."
+  },
+  {
+    "so": "She cleaned the kitchen, so she was able to cook without distraction.",
+    "yet": "She cleaned the kitchen, yet she was unable to cook without distraction.",
+    "notso": "She did not clean the kitchen, so she was unable to cook without distraction.",
+    "notyet": "She did not clean the kitchen, yet she was able to cook without distraction."
+  },
+  {
+    "so": "The farmer fed the animals, so they were able to stay healthy longer.",
+    "yet": "The farmer fed the animals, yet they were unable to stay healthy longer.",
+    "notso": "The farmer did not feed the animals, so they were unable to stay healthy longer.",
+    "notyet": "The farmer did not feed the animals, yet they were able to stay healthy longer."
+  },
+  {
+    "so": "He studied the recipe, so he was able to bake the cake correctly.",
+    "yet": "He studied the recipe, yet he was unable to bake the cake correctly.",
+    "notso": "He did not study the recipe, so he was unable to bake the cake correctly.",
+    "notyet": "He did not study the recipe, yet he was able to bake the cake correctly."
+  },
+  {
+    "so": "We booked the tickets, so we were able to attend the concert tonight.",
+    "yet": "We booked the tickets, yet we were unable to attend the concert tonight.",
+    "notso": "We did not book the tickets, so we were unable to attend the concert tonight.",
+    "notyet": "We did not book the tickets, yet we were able to attend the concert tonight."
+  },
+  {
+    "so": "The athlete trained daily, so she was able to break the record again.",
+    "yet": "The athlete trained daily, yet she was unable to break the record again.",
+    "notso": "The athlete did not train daily, so she was unable to break the record again.",
+    "notyet": "The athlete did not train daily, yet she was able to break the record again."
+  },
+  {
+    "so": "He repaired the window, so he was able to keep the house warm inside.",
+    "yet": "He repaired the window, yet he was unable to keep the house warm inside.",
+    "notso": "He did not repair the window, so he was unable to keep the house warm inside.",
+    "notyet": "He did not repair the window, yet he was able to keep the house warm inside."
+  },
+  {
+    "so": "They charged their phones, so they were able to navigate the city maps.",
+    "yet": "They charged their phones, yet they were unable to navigate the city maps.",
+    "notso": "They did not charge their phones, so they were unable to navigate the city maps.",
+    "notyet": "They did not charge their phones, yet they were able to navigate the city maps."
+  },
+  {
+    "so": "I wore hiking boots, so I was able to cross the rocky path safely.",
+    "yet": "I wore hiking boots, yet I was unable to cross the rocky path safely.",
+    "notso": "I did not wear hiking boots, so I was unable to cross the rocky path safely.",
+    "notyet": "I did not wear hiking boots, yet I was able to cross the rocky path safely."
+  },
+  {
+    "so": "She oiled the hinges, so she was able to open the door without noise.",
+    "yet": "She oiled the hinges, yet she was unable to open the door without noise.",
+    "notso": "She did not oil the hinges, so she was unable to open the door without noise.",
+    "notyet": "She did not oil the hinges, yet she was able to open the door without noise."
+  },
+  {
+    "so": "We carried the map, so we were able to find the hidden forest trail.",
+    "yet": "We carried the map, yet we were unable to find the hidden forest trail.",
+    "notso": "We did not carry the map, so we were unable to find the hidden forest trail.",
+    "notyet": "We did not carry the map, yet we were able to find the hidden forest trail."
+  },
+  {
+    "so": "The student revised daily, so he was able to pass the final exam.",
+    "yet": "The student revised daily, yet he was unable to pass the final exam.",
+    "notso": "The student did not revise daily, so he was unable to pass the final exam.",
+    "notyet": "The student did not revise daily, yet he was able to pass the final exam."
+  },
+  {
+    "so": "The driver checked the brakes, so he was able to stop on the hill.",
+    "yet": "The driver checked the brakes, yet he was unable to stop on the hill.",
+    "notso": "The driver did not check the brakes, so he was unable to stop on the hill.",
+    "notyet": "The driver did not check the brakes, yet he was able to stop on the hill."
+  },
+  {
+    "so": "She zipped the suitcase, so she was able to carry it on the flight.",
+    "yet": "She zipped the suitcase, yet she was unable to carry it on the flight.",
+    "notso": "She did not zip the suitcase, so she was unable to carry it on the flight.",
+    "notyet": "She did not zip the suitcase, yet she was able to carry it on the flight."
+  },
+  {
+    "so": "We cleaned the garage, so we were able to park the car inside again.",
+    "yet": "We cleaned the garage, yet we were unable to park the car inside again.",
+    "notso": "We did not clean the garage, so we were unable to park the car inside again.",
+    "notyet": "We did not clean the garage, yet we were able to park the car inside again."
+  },
+  {
+    "so": "He paid the fine quickly, so he was able to renew his license early.",
+    "yet": "He paid the fine quickly, yet he was unable to renew his license early.",
+    "notso": "He did not pay the fine quickly, so he was unable to renew his license early.",
+    "notyet": "He did not pay the fine quickly, yet he was able to renew his license early."
+  },
+  {
+    "so": "She locked the cabinet, so she was able to keep the files secure.",
+    "yet": "She locked the cabinet, yet she was unable to keep the files secure.",
+    "notso": "She did not lock the cabinet, so she was unable to keep the files secure.",
+    "notyet": "She did not lock the cabinet, yet she was able to keep the files secure."
+  },
+  {
+    "so": "He backed up the data, so he was able to restore the system quickly.",
+    "yet": "He backed up the data, yet he was unable to restore the system quickly.",
+    "notso": "He did not back up the data, so he was unable to restore the system quickly.",
+    "notyet": "He did not back up the data, yet he was able to restore the system quickly."
+  },
+  {
+    "so": "We packed warm clothes, so we were able to stay comfortable in winter.",
+    "yet": "We packed warm clothes, yet we were unable to stay comfortable in winter.",
+    "notso": "We did not pack warm clothes, so we were unable to stay comfortable in winter.",
+    "notyet": "We did not pack warm clothes, yet we were able to stay comfortable in winter."
+  },
+  {
+    "so": "The actor memorized lines, so he was able to deliver them without pause.",
+    "yet": "The actor memorized lines, yet he was unable to deliver them without pause.",
+    "notso": "The actor did not memorize lines, so he was unable to deliver them without pause.",
+    "notyet": "The actor did not memorize lines, yet he was able to deliver them without pause."
+  },
+  {
+    "so": "The gardener watered plants, so they were able to bloom during summer.",
+    "yet": "The gardener watered plants, yet they were unable to bloom during summer.",
+    "notso": "The gardener did not water plants, so they were unable to bloom during summer.",
+    "notyet": "The gardener did not water plants, yet they were able to bloom during summer."
+  },
+  {
+    "so": "I updated the app, so I was able to use the latest new features.",
+    "yet": "I updated the app, yet I was unable to use the latest new features.",
+    "notso": "I did not update the app, so I was unable to use the latest new features.",
+    "notyet": "I did not update the app, yet I was able to use the latest new features."
+  },
+  {
+    "so": "They wore helmets, so they were able to ride the bikes more safely.",
+    "yet": "They wore helmets, yet they were unable to ride the bikes more safely.",
+    "notso": "They did not wear helmets, so they were unable to ride the bikes more safely.",
+    "notyet": "They did not wear helmets, yet they were able to ride the bikes more safely."
+  },
+  {
+    "so": "She organized her notes, so she was able to present the talk clearly.",
+    "yet": "She organized her notes, yet she was unable to present the talk clearly.",
+    "notso": "She did not organize her notes, so she was unable to present the talk clearly.",
+    "notyet": "She did not organize her notes, yet she was able to present the talk clearly."
+  },
+  {
+    "so": "The team reviewed the plan, so they were able to avoid serious mistakes.",
+    "yet": "The team reviewed the plan, yet they were unable to avoid serious mistakes.",
+    "notso": "The team did not review the plan, so they were unable to avoid serious mistakes.",
+    "notyet": "The team did not review the plan, yet they were able to avoid serious mistakes."
+  },
+  {
+    "so": "The soldier polished his armor, so he was able to impress the commander.",
+    "yet": "The soldier polished his armor, yet he was unable to impress the commander.",
+    "notso": "The soldier did not polish his armor, so he was unable to impress the commander.",
+    "notyet": "The soldier did not polish his armor, yet he was able to impress the commander."
+  },
+  {
+    "so": "He cleaned the glasses, so he was able to see the board much better.",
+    "yet": "He cleaned the glasses, yet he was unable to see the board much better.",
+    "notso": "He did not clean the glasses, so he was unable to see the board much better.",
+    "notyet": "He did not clean the glasses, yet he was able to see the board much better."
+  },
+  {
+    "so": "We cooked the pasta, so we were able to serve dinner right on time.",
+    "yet": "We cooked the pasta, yet we were unable to serve dinner right on time.",
+    "notso": "We did not cook the pasta, so we were unable to serve dinner right on time.",
+    "notyet": "We did not cook the pasta, yet we were able to serve dinner right on time."
+  },
+  {
+    "so": "She ironed her uniform, so she was able to look professional at work.",
+    "yet": "She ironed her uniform, yet she was unable to look professional at work.",
+    "notso": "She did not iron her uniform, so she was unable to look professional at work.",
+    "notyet": "She did not iron her uniform, yet she was able to look professional at work."
+  },
+  {
+    "so": "The doctor studied hard, so he was able to diagnose the illness quickly.",
+    "yet": "The doctor studied hard, yet he was unable to diagnose the illness quickly.",
+    "notso": "The doctor did not study hard, so he was unable to diagnose the illness quickly.",
+    "notyet": "The doctor did not study hard, yet he was able to diagnose the illness quickly."
+  },
+  {
+    "so": "The crew checked supplies, so they were able to finish the trip safely.",
+    "yet": "The crew checked supplies, yet they were unable to finish the trip safely.",
+    "notso": "The crew did not check supplies, so they were unable to finish the trip safely.",
+    "notyet": "The crew did not check supplies, yet they were able to finish the trip safely."
+  },
+  {
+    "so": "He tightened the bolts, so he was able to stabilize the entire machine.",
+    "yet": "He tightened the bolts, yet he was unable to stabilize the entire machine.",
+    "notso": "He did not tighten the bolts, so he was unable to stabilize the entire machine.",
+    "notyet": "He did not tighten the bolts, yet he was able to stabilize the entire machine."
+  },
+  {
+    "so": "We took detailed notes, so we were able to recall the lecture later.",
+    "yet": "We took detailed notes, yet we were unable to recall the lecture later.",
+    "notso": "We did not take detailed notes, so we were unable to recall the lecture later.",
+    "notyet": "We did not take detailed notes, yet we were able to recall the lecture later."
+  },
+  {
+    "so": "She wore a raincoat, so she was able to stay dry in heavy showers.",
+    "yet": "She wore a raincoat, yet she was unable to stay dry in heavy showers.",
+    "notso": "She did not wear a raincoat, so she was unable to stay dry in heavy showers.",
+    "notyet": "She did not wear a raincoat, yet she was able to stay dry in heavy showers."
+  },
+  {
+    "so": "The explorer drew a map, so he was able to return to the camp later.",
+    "yet": "The explorer drew a map, yet he was unable to return to the camp later.",
+    "notso": "The explorer did not draw a map, so he was unable to return to the camp later.",
+    "notyet": "The explorer did not draw a map, yet he was able to return to the camp later."
+  },
+  {
+    "so": "The musician tuned the guitar, so she was able to play the melody well.",
+    "yet": "The musician tuned the guitar, yet she was unable to play the melody well.",
+    "notso": "The musician did not tune the guitar, so she was unable to play the melody well.",
+    "notyet": "The musician did not tune the guitar, yet she was able to play the melody well."
+  },
+  {
+    "so": "The student wrote a draft, so he was able to revise the essay smoothly.",
+    "yet": "The student wrote a draft, yet he was unable to revise the essay smoothly.",
+    "notso": "The student did not write a draft, so he was unable to revise the essay smoothly.",
+    "notyet": "The student did not write a draft, yet he was able to revise the essay smoothly."
+  },
+  {
+    "so": "The chef tasted the soup, so she was able to adjust the seasoning properly.",
+    "yet": "The chef tasted the soup, yet she was unable to adjust the seasoning properly.",
+    "notso": "The chef did not taste the soup, so she was unable to adjust the seasoning properly.",
+    "notyet": "The chef did not taste the soup, yet she was able to adjust the seasoning properly."
+  },
+  {
+    "so": "They charged the batteries, so they were able to use the camera all day.",
+    "yet": "They charged the batteries, yet they were unable to use the camera all day.",
+    "notso": "They did not charge the batteries, so they were unable to use the camera all day.",
+    "notyet": "They did not charge the batteries, yet they were able to use the camera all day."
+  },
+  {
+    "so": "He sharpened the knife, so he was able to cut the vegetables neatly.",
+    "yet": "He sharpened the knife, yet he was unable to cut the vegetables neatly.",
+    "notso": "He did not sharpen the knife, so he was unable to cut the vegetables neatly.",
+    "notyet": "He did not sharpen the knife, yet he was able to cut the vegetables neatly."
+  },
+  {
+    "so": "She cleared the desk, so she was able to focus on her work easily.",
+    "yet": "She cleared the desk, yet she was unable to focus on her work easily.",
+    "notso": "She did not clear the desk, so she was unable to focus on her work easily.",
+    "notyet": "She did not clear the desk, yet she was able to focus on her work easily."
+  },
+  {
+    "so": "The engineer tested the circuit, so he was able to detect the fault quickly.",
+    "yet": "The engineer tested the circuit, yet he was unable to detect the fault quickly.",
+    "notso": "The engineer did not test the circuit, so he was unable to detect the fault quickly.",
+    "notyet": "The engineer did not test the circuit, yet he was able to detect the fault quickly."
+  },
+  {
+    "so": "We built a shelter, so we were able to sleep safely in the forest.",
+    "yet": "We built a shelter, yet we were unable to sleep safely in the forest.",
+    "notso": "We did not build a shelter, so we were unable to sleep safely in the forest.",
+    "notyet": "We did not build a shelter, yet we were able to sleep safely in the forest."
+  },
+  {
+    "so": "He locked the door, so he was able to secure the house overnight.",
+    "yet": "He locked the door, yet he was unable to secure the house overnight.",
+    "notso": "He did not lock the door, so he was unable to secure the house overnight.",
+    "notyet": "He did not lock the door, yet he was able to secure the house overnight."
+  },
+  {
+    "so": "She polished her shoes, so she was able to look neat at the event.",
+    "yet": "She polished her shoes, yet she was unable to look neat at the event.",
+    "notso": "She did not polish her shoes, so she was unable to look neat at the event.",
+    "notyet": "She did not polish her shoes, yet she was able to look neat at the event."
+  },
+  {
+    "so": "The writer outlined the story, so he was able to complete the novel.",
+    "yet": "The writer outlined the story, yet he was unable to complete the novel.",
+    "notso": "The writer did not outline the story, so he was unable to complete the novel.",
+    "notyet": "The writer did not outline the story, yet he was able to complete the novel."
+  },
+  {
+    "so": "The farmer irrigated the field, so he was able to harvest good crops.",
+    "yet": "The farmer irrigated the field, yet he was unable to harvest good crops.",
+    "notso": "The farmer did not irrigate the field, so he was unable to harvest good crops.",
+    "notyet": "The farmer did not irrigate the field, yet he was able to harvest good crops."
+  },
+  {
+    "so": "They reserved tickets early, so they were able to attend the concert.",
+    "yet": "They reserved tickets early, yet they were unable to attend the concert.",
+    "notso": "They did not reserve tickets early, so they were unable to attend the concert.",
+    "notyet": "They did not reserve tickets early, yet they were able to attend the concert."
+  },
+  {
+    "so": "He repaired the roof, so he was able to stop the rain from leaking inside.",
+    "yet": "He repaired the roof, yet he was unable to stop the rain from leaking inside.",
+    "notso": "He did not repair the roof, so he was unable to stop the rain from leaking inside.",
+    "notyet": "He did not repair the roof, yet he was able to stop the rain from leaking inside."
+  },
+  {
+    "so": "She cleaned the keyboard, so she was able to type more comfortably.",
+    "yet": "She cleaned the keyboard, yet she was unable to type more comfortably.",
+    "notso": "She did not clean the keyboard, so she was unable to type more comfortably.",
+    "notyet": "She did not clean the keyboard, yet she was able to type more comfortably."
+  },
+  {
+    "so": "The team checked the weather, so they were able to plan the trip wisely.",
+    "yet": "The team checked the weather, yet they were unable to plan the trip wisely.",
+    "notso": "The team did not check the weather, so they were unable to plan the trip wisely.",
+    "notyet": "The team did not check the weather, yet they were able to plan the trip wisely."
+  },
+  {
+    "so": "I saved the draft, so I was able to recover my work after the crash.",
+    "yet": "I saved the draft, yet I was unable to recover my work after the crash.",
+    "notso": "I did not save the draft, so I was unable to recover my work after the crash.",
+    "notyet": "I did not save the draft, yet I was able to recover my work after the crash."
+  },
+  {
+    "so": "They cleaned the lab, so they were able to conduct experiments safely.",
+    "yet": "They cleaned the lab, yet they were unable to conduct experiments safely.",
+    "notso": "They did not clean the lab, so they were unable to conduct experiments safely.",
+    "notyet": "They did not clean the lab, yet they were able to conduct experiments safely."
+  },
+  {
+    "so": "The child practiced daily, so he was able to play the piano well.",
+    "yet": "The child practiced daily, yet he was unable to play the piano well.",
+    "notso": "The child did not practice daily, so he was unable to play the piano well.",
+    "notyet": "The child did not practice daily, yet he was able to play the piano well."
+  },
+  {
+    "so": "She checked the fuel, so she was able to drive without interruptions.",
+    "yet": "She checked the fuel, yet she was unable to drive without interruptions.",
+    "notso": "She did not check the fuel, so she was unable to drive without interruptions.",
+    "notyet": "She did not check the fuel, yet she was able to drive without interruptions."
+  },
+  {
+    "so": "He organized the files, so he was able to retrieve documents quickly.",
+    "yet": "He organized the files, yet he was unable to retrieve documents quickly.",
+    "notso": "He did not organize the files, so he was unable to retrieve documents quickly.",
+    "notyet": "He did not organize the files, yet he was able to retrieve documents quickly."
+  }
+]

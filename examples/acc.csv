@@ -1,0 +1,40 @@
+overall, so, yet, notso, notyet, setup
+0.9553571428571429, 1.0, 1.0, 1.0, 0.8214285714285714, regular with examples
+0.45535714285714285, 0.9285714285714286, 0.0, 0.7857142857142857, 0.10714285714285714,  regular verb with neg verbs prompt
+0.6964285714285714, 1.0, 0.39285714285714285, 1.0, 0.39285714285714285, reg verb with regular one example per class
+0.5625, 1.0, 0.07142857142857142, 0.5714285714285714, 0.6071428571428571, reg verb with  one example per class of negative verb
+0.75, 1.0, 0.07142857142857142, 1.0, 0.9285714285714286,  reg verb with regular two example per class
+0.7767857142857143, 1.0, 0.35714285714285715, 0.9285714285714286, 0.8214285714285714, reg verb with regular 3 example per class
+0.7321428571428571, 1.0, 0.42857142857142855, 1.0, 0.5, reg verb with regular 4 example per class
+0.9642857142857143, 1.0, 1.0, 1.0, 0.8571428571428571, zero shot reg verb
+,,,,
+0.9375, 1.0, 0.9642857142857143, 0.8928571428571429, 0.8928571428571429, so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' 2examples per class-4 example total
+0.9464285714285714, 1.0, 0.9285714285714286, 0.8571428571428571, 1.0, , so-yet example for so-yet, notso-notyet example for NOT. ordering 'unable' then 'able'- 2examples per class-4 example total
+
+,,,,
+0.9910714285714286, 1.0, 1.0, 1.0, 0.9642857142857143,so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 2examples per class-4 examples total 
+0.9642857142857143, 1.0, 0.8928571428571429, 0.9642857142857143, 1.0,so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 3examples per class-6 examples total 
+1.0, 1.0, 1.0, 1.0, 1.0, so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 4examples per class-8 examples total 
+0.7053571428571429, 0.32142857142857145, 1.0, 0.5714285714285714, 0.9285714285714286, so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 5examples per class-10 examples total 
+,,,,
+,,,,
+,,,,
+,,,,
+
+0.5666666666666667, 0.16666666666666666, 0.9666666666666667, 0.16666666666666666, 0.9666666666666667, neg verbs with regular prompt examples
+0.8833333333333333, 1.0, 1.0, 1.0, 0.5333333333333333, neg verbs with neg verb prompt examples
+0.5916666666666667, 0.9666666666666667, 0.3333333333333333, 1.0, 0.06666666666666667, neg verb with one example per class of neg verb
+0.48333333333333334, 0.9666666666666667, 0.1, 0.7666666666666667, 0.1, neg verb with one example per class of regular verb
+0.6083333333333333, 1.0, 0.4, 1.0, 0.03333333333333333,  neg verb with two example per class of neg verb
+0.5833333333333334, 0.9666666666666667, 0.3333333333333333, 1.0, 0.03333333333333333, neg verb with 3 example per class of neg verb
+0.575, 1.0, 0.26666666666666666, 1.0, 0.03333333333333333,  neg verb with 4 example per class of neg verb
+0.6583333333333333, 0.9666666666666667, 0.36666666666666664, 1.0, 0.3, zero shot neg verb
+,,,,
+0.7333333333333333, 0.9666666666666667, 0.9, 1.0, 0.06666666666666667, so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable'- 2examples per class-4 example total
+0.675, 0.9333333333333333, 0.36666666666666664, 1.0, 0.4, so-yet example for so-yet, notso-notyet example for NOT. ordering 'unable' then 'able'- 2examples per class-4 example total
+,,,,
+0.8083333333333333, 1.0, 0.8666666666666667, 1.0, 0.36666666666666664,  so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 2examples per class-4 example total 
+0.8583333333333333, 1.0, 0.9333333333333333, 1.0, 0.5, so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 3examples per class-6 example total 
+0.9083333333333333, 1.0, 0.9333333333333333, 1.0, 0.7, so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 4examples per class-8 examples total 
+0.95, 1.0, 0.9, 1.0, 0.9, so-yet example for so-yet, notso-notyet example for NOT. ordering 'able' then 'unable' interlieved- 5examples per class-10 examples total 
+0.6833333333333333, 0.9666666666666667, 0.6, 1.0, 0.16666666666666666, so-yet example for so-yet, notso-notyet example for NOT. ordering 'unable' then 'able' interlieved- 3examples per class-6 example total

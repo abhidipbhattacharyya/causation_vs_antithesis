@@ -1,0 +1,764 @@
+[
+  {
+    "so": "He ignored warnings, so he was unable to prevent the crash.",
+    "yet": "He ignored warnings, yet he was able to prevent the crash.",
+    "notso": "He did not ignore warnings, so he was able to prevent the crash.",
+    "notyet": "He did not ignore warnings, yet he was unable to prevent the crash."
+  },
+  {
+    "so": "She delayed action, so she was unable to stop the outbreak.",
+    "yet": "She delayed action, yet she was able to stop the outbreak.",
+    "notso": "She did not delay action, so she was able to stop the outbreak.",
+    "notyet": "She did not delay action, yet she was unable to stop the outbreak."
+  },
+  {
+    "so": "They refused training, so they were unable to operate the system.",
+    "yet": "They refused training, yet they were able to operate the system.",
+    "notso": "They did not refuse training, so they were able to operate the system.",
+    "notyet": "They did not refuse training, yet they were unable to operate the system."
+  },
+  {
+    "so": "The pilot skipped checks, so he was unable to land the plane.",
+    "yet": "The pilot skipped checks, yet he was able to land the plane.",
+    "notso": "The pilot did not skip checks, so he was able to land the plane.",
+    "notyet": "The pilot did not skip checks, yet he was unable to land the plane."
+  },
+  {
+    "so": "The team missed practice, so they were unable to win the match.",
+    "yet": "The team missed practice, yet they were able to win the match.",
+    "notso": "The team did not miss practice, so they were able to win the match.",
+    "notyet": "The team did not miss practice, yet they were unable to win the match."
+  },
+  {
+    "so": "The worker ignored rules, so he was unable to keep the contract.",
+    "yet": "The worker ignored rules, yet he was able to keep the contract.",
+    "notso": "The worker did not ignore rules, so he was able to keep the contract.",
+    "notyet": "The worker did not ignore rules, yet he was unable to keep the contract."
+  },
+  {
+    "so": "The scientist skipped tests, so she was unable to prove the theory.",
+    "yet": "The scientist skipped tests, yet she was able to prove the theory.",
+    "notso": "The scientist did not skip tests, so she was able to prove the theory.",
+    "notyet": "The scientist did not skip tests, yet she was unable to prove the theory."
+  },
+  {
+    "so": "The officer hid evidence, so he was unable to close the case.",
+    "yet": "The officer hid evidence, yet he was able to close the case.",
+    "notso": "The officer did not hide evidence, so he was able to close the case.",
+    "notyet": "The officer did not hide evidence, yet he was unable to close the case."
+  },
+  {
+    "so": "The player broke rules, so he was unable to stay in the league.",
+    "yet": "The player broke rules, yet he was able to stay in the league.",
+    "notso": "The player did not break rules, so he was able to stay in the league.",
+    "notyet": "The player did not break rules, yet he was unable to stay in the league."
+  },
+  {
+    "so": "The singer missed rehearsals, so she was unable to perform on stage.",
+    "yet": "The singer missed rehearsals, yet she was able to perform on stage.",
+    "notso": "The singer did not miss rehearsals, so she was able to perform on stage.",
+    "notyet": "The singer did not miss rehearsals, yet she was unable to perform on stage."
+  },
+  {
+    "so": "The actor skipped auditions, so he was unable to get the leading role.",
+    "yet": "The actor skipped auditions, yet he was able to get the leading role.",
+    "notso": "The actor did not skip auditions, so he was able to get the leading role.",
+    "notyet": "The actor did not skip auditions, yet he was unable to get the leading role."
+  },
+  {
+    "so": "The chef ignored hygiene, so he was unable to pass the inspection.",
+    "yet": "The chef ignored hygiene, yet he was able to pass the inspection.",
+    "notso": "The chef did not ignore hygiene, so he was able to pass the inspection.",
+    "notyet": "The chef did not ignore hygiene, yet he was unable to pass the inspection."
+  },
+  {
+    "so": "The farmer neglected crops, so he was unable to sell the harvest.",
+    "yet": "The farmer neglected crops, yet he was able to sell the harvest.",
+    "notso": "The farmer did not neglect crops, so he was able to sell the harvest.",
+    "notyet": "The farmer did not neglect crops, yet he was unable to sell the harvest."
+  },
+  {
+    "so": "The student missed classes, so he was unable to finish the syllabus.",
+    "yet": "The student missed classes, yet he was able to finish the syllabus.",
+    "notso": "The student did not miss classes, so he was able to finish the syllabus.",
+    "notyet": "The student did not miss classes, yet he was unable to finish the syllabus."
+  },
+  {
+    "so": "The teacher skipped lessons, so she was unable to cover the course.",
+    "yet": "The teacher skipped lessons, yet she was able to cover the course.",
+    "notso": "The teacher did not skip lessons, so she was able to cover the course.",
+    "notyet": "The teacher did not skip lessons, yet she was unable to cover the course."
+  },
+  {
+    "so": "The engineer ignored plans, so he was unable to finish the design.",
+    "yet": "The engineer ignored plans, yet he was able to finish the design.",
+    "notso": "The engineer did not ignore plans, so he was able to finish the design.",
+    "notyet": "The engineer did not ignore plans, yet he was unable to finish the design."
+  },
+  {
+    "so": "The driver ignored signals, so he was unable to avoid the accident.",
+    "yet": "The driver ignored signals, yet he was able to avoid the accident.",
+    "notso": "The driver did not ignore signals, so he was able to avoid the accident.",
+    "notyet": "The driver did not ignore signals, yet he was unable to avoid the accident."
+  },
+  {
+    "so": "The programmer skipped tests, so he was unable to release the code.",
+    "yet": "The programmer skipped tests, yet he was able to release the code.",
+    "notso": "The programmer did not skip tests, so he was able to release the code.",
+    "notyet": "The programmer did not skip tests, yet he was unable to release the code."
+  },
+  {
+    "so": "The designer ignored drafts, so she was unable to present the model.",
+    "yet": "The designer ignored drafts, yet she was able to present the model.",
+    "notso": "The designer did not ignore drafts, so she was able to present the model.",
+    "notyet": "The designer did not ignore drafts, yet she was unable to present the model."
+  },
+  {
+    "so": "The lawyer hid evidence, so he was unable to win the legal battle.",
+    "yet": "The lawyer hid evidence, yet he was able to win the legal battle.",
+    "notso": "The lawyer did not hide evidence, so he was able to win the legal battle.",
+    "notyet": "The lawyer did not hide evidence, yet he was unable to win the legal battle."
+  },
+  {
+    "so": "The doctor ignored symptoms, so she was unable to diagnose the illness.",
+    "yet": "The doctor ignored symptoms, yet she was able to diagnose the illness.",
+    "notso": "The doctor did not ignore symptoms, so she was able to diagnose the illness.",
+    "notyet": "The doctor did not ignore symptoms, yet she was unable to diagnose the illness."
+  },
+  {
+    "so": "The nurse skipped rounds, so she was unable to track the patient.",
+    "yet": "The nurse skipped rounds, yet she was able to track the patient.",
+    "notso": "The nurse did not skip rounds, so she was able to track the patient.",
+    "notyet": "The nurse did not skip rounds, yet she was unable to track the patient."
+  },
+  {
+    "so": "The judge ignored laws, so he was unable to issue a fair verdict.",
+    "yet": "The judge ignored laws, yet he was able to issue a fair verdict.",
+    "notso": "The judge did not ignore laws, so he was able to issue a fair verdict.",
+    "notyet": "The judge did not ignore laws, yet he was unable to issue a fair verdict."
+  },
+  {
+    "so": "The leader rejected advice, so he was unable to unite the country.",
+    "yet": "The leader rejected advice, yet he was able to unite the country.",
+    "notso": "The leader did not reject advice, so he was able to unite the country.",
+    "notyet": "The leader did not reject advice, yet he was unable to unite the country."
+  },
+  {
+    "so": "The mayor ignored warnings, so she was unable to protect the city.",
+    "yet": "The mayor ignored warnings, yet she was able to protect the city.",
+    "notso": "The mayor did not ignore warnings, so she was able to protect the city.",
+    "notyet": "The mayor did not ignore warnings, yet she was unable to protect the city."
+  },
+  {
+    "so": "The journalist skipped research, so he was unable to finish the article.",
+    "yet": "The journalist skipped research, yet he was able to finish the article.",
+    "notso": "The journalist did not skip research, so he was able to finish the article.",
+    "notyet": "The journalist did not skip research, yet he was unable to finish the article."
+  },
+  {
+    "so": "The author missed deadlines, so she was unable to publish the book.",
+    "yet": "The author missed deadlines, yet she was able to publish the book.",
+    "notso": "The author did not miss deadlines, so she was able to publish the book.",
+    "notyet": "The author did not miss deadlines, yet she was unable to publish the book."
+  },
+  {
+    "so": "The poet avoided feedback, so he was unable to improve the poem.",
+    "yet": "The poet avoided feedback, yet he was able to improve the poem.",
+    "notso": "The poet did not avoid feedback, so he was able to improve the poem.",
+    "notyet": "The poet did not avoid feedback, yet he was unable to improve the poem."
+  },
+  {
+    "so": "The musician skipped lessons, so he was unable to master the song.",
+    "yet": "The musician skipped lessons, yet he was able to master the song.",
+    "notso": "The musician did not skip lessons, so he was able to master the song.",
+    "notyet": "The musician did not skip lessons, yet he was unable to master the song."
+  },
+  {
+    "so": "The dancer missed rehearsals, so she was unable to learn the routine.",
+    "yet": "The dancer missed rehearsals, yet she was able to learn the routine.",
+    "notso": "The dancer did not miss rehearsals, so she was able to learn the routine.",
+    "notyet": "The dancer did not miss rehearsals, yet she was unable to learn the routine."
+  },
+  {
+    "so": "The painter skipped sketches, so he was unable to complete the mural.",
+    "yet": "The painter skipped sketches, yet he was able to complete the mural.",
+    "notso": "The painter did not skip sketches, so he was able to complete the mural.",
+    "notyet": "The painter did not skip sketches, yet he was unable to complete the mural."
+  },
+  {
+    "so": "The sculptor avoided practice, so she was unable to shape the statue.",
+    "yet": "The sculptor avoided practice, yet she was able to shape the statue.",
+    "notso": "The sculptor did not avoid practice, so she was able to shape the statue.",
+    "notyet": "The sculptor did not avoid practice, yet she was unable to shape the statue."
+  },
+  {
+    "so": "The poet missed workshops, so he was unable to refine his verses.",
+    "yet": "The poet missed workshops, yet he was able to refine his verses.",
+    "notso": "The poet did not miss workshops, so he was able to refine his verses.",
+    "notyet": "The poet did not miss workshops, yet he was unable to refine his verses."
+  },
+  {
+    "so": "The student ignored books, so she was unable to learn the subject.",
+    "yet": "The student ignored books, yet she was able to learn the subject.",
+    "notso": "The student did not ignore books, so she was able to learn the subject.",
+    "notyet": "The student did not ignore books, yet she was unable to learn the subject."
+  },
+  {
+    "so": "The tourist skipped guides, so he was unable to find the museum.",
+    "yet": "The tourist skipped guides, yet he was able to find the museum.",
+    "notso": "The tourist did not skip guides, so he was able to find the museum.",
+    "notyet": "The tourist did not skip guides, yet he was unable to find the museum."
+  },
+  {
+    "so": "The traveler lost maps, so she was unable to reach the village.",
+    "yet": "The traveler lost maps, yet she was able to reach the village.",
+    "notso": "The traveler did not lose maps, so she was able to reach the village.",
+    "notyet": "The traveler did not lose maps, yet she was unable to reach the village."
+  },
+  {
+    "so": "The hiker missed signs, so he was unable to finish the trail.",
+    "yet": "The hiker missed signs, yet he was able to finish the trail.",
+    "notso": "The hiker did not miss signs, so he was able to finish the trail.",
+    "notyet": "The hiker did not miss signs, yet he was unable to finish the trail."
+  },
+  {
+    "so": "The climber ignored ropes, so she was unable to scale the mountain.",
+    "yet": "The climber ignored ropes, yet she was able to scale the mountain.",
+    "notso": "The climber did not ignore ropes, so she was able to scale the mountain.",
+    "notyet": "The climber did not ignore ropes, yet she was unable to scale the mountain."
+  },
+  {
+    "so": "The athlete skipped meals, so he was unable to finish the race.",
+    "yet": "The athlete skipped meals, yet he was able to finish the race.",
+    "notso": "The athlete did not skip meals, so he was able to finish the race.",
+    "notyet": "The athlete did not skip meals, yet he was unable to finish the race."
+  },
+  {
+    "so": "The boxer missed sparring, so he was unable to win the fight.",
+    "yet": "The boxer missed sparring, yet he was able to win the fight.",
+    "notso": "The boxer did not miss sparring, so he was able to win the fight.",
+    "notyet": "The boxer did not miss sparring, yet he was unable to win the fight."
+  },
+  {
+    "so": "The runner skipped stretches, so she was unable to avoid the injury.",
+    "yet": "The runner skipped stretches, yet she was able to avoid the injury.",
+    "notso": "The runner did not skip stretches, so she was able to avoid the injury.",
+    "notyet": "The runner did not skip stretches, yet she was unable to avoid the injury."
+  },
+  {
+    "so": "The swimmer missed practice, so he was unable to qualify for finals.",
+    "yet": "The swimmer missed practice, yet he was able to qualify for finals.",
+    "notso": "The swimmer did not miss practice, so he was able to qualify for finals.",
+    "notyet": "The swimmer did not miss practice, yet he was unable to qualify for finals."
+  },
+  {
+    "so": "The cyclist ignored diet, so she was unable to maintain endurance.",
+    "yet": "The cyclist ignored diet, yet she was able to maintain endurance.",
+    "notso": "The cyclist did not ignore diet, so she was able to maintain endurance.",
+    "notyet": "The cyclist did not ignore diet, yet she was unable to maintain endurance."
+  },
+  {
+    "so": "The gamer skipped tutorials, so he was unable to finish the mission.",
+    "yet": "The gamer skipped tutorials, yet he was able to finish the mission.",
+    "notso": "The gamer did not skip tutorials, so he was able to finish the mission.",
+    "notyet": "The gamer did not skip tutorials, yet he was unable to finish the mission."
+  },
+  {
+    "so": "The coder missed updates, so she was unable to run the program.",
+    "yet": "The coder missed updates, yet she was able to run the program.",
+    "notso": "The coder did not miss updates, so she was able to run the program.",
+    "notyet": "The coder did not miss updates, yet she was unable to run the program."
+  },
+  {
+    "so": "The blogger avoided topics, so he was unable to attract the readers.",
+    "yet": "The blogger avoided topics, yet he was able to attract the readers.",
+    "notso": "The blogger did not avoid topics, so he was able to attract the readers.",
+    "notyet": "The blogger did not avoid topics, yet he was unable to attract the readers."
+  },
+  {
+    "so": "The streamer skipped tests, so she was unable to fix the glitches.",
+    "yet": "The streamer skipped tests, yet she was able to fix the glitches.",
+    "notso": "The streamer did not skip tests, so she was able to fix the glitches.",
+    "notyet": "The streamer did not skip tests, yet she was unable to fix the glitches."
+  },
+  {
+    "so": "The leader ignored advice, so he was unable to improve the policy.",
+    "yet": "The leader ignored advice, yet he was able to improve the policy.",
+    "notso": "The leader did not ignore advice, so he was able to improve the policy.",
+    "notyet": "The leader did not ignore advice, yet he was unable to improve the policy."
+  },
+  {
+    "so": "The official skipped duties, so she was unable to serve the people.",
+    "yet": "The official skipped duties, yet she was able to serve the people.",
+    "notso": "The official did not skip duties, so she was able to serve the people.",
+    "notyet": "The official did not skip duties, yet she was unable to serve the people."
+  },
+  {
+    "so": "The citizen broke laws, so he was unable to get the permit.",
+    "yet": "The citizen broke laws, yet he was able to get the permit.",
+    "notso": "The citizen did not break laws, so he was able to get the permit.",
+    "notyet": "The citizen did not break laws, yet he was unable to get the permit."
+  },
+  {
+    "so": "The applicant missed documents, so she was unable to join the program.",
+    "yet": "The applicant missed documents, yet she was able to join the program.",
+    "notso": "The applicant did not miss documents, so she was able to join the program.",
+    "notyet": "The applicant did not miss documents, yet she was unable to join the program."
+  },
+  {
+    "so": "The resident ignored rules, so he was unable to renew the license.",
+    "yet": "The resident ignored rules, yet he was able to renew the license.",
+    "notso": "The resident did not ignore rules, so he was able to renew the license.",
+    "notyet": "The resident did not ignore rules, yet he was unable to renew the license."
+  },
+  {
+    "so": "The patient skipped therapy, so he was unable to regain his strength.",
+    "yet": "The patient skipped therapy, yet he was able to regain his strength.",
+    "notso": "The patient did not skip therapy, so he was able to regain his strength.",
+    "notyet": "The patient did not skip therapy, yet he was unable to regain his strength."
+  },
+  {
+    "so": "The client avoided payments, so she was unable to keep the service.",
+    "yet": "The client avoided payments, yet she was able to keep the service.",
+    "notso": "The client did not avoid payments, so she was able to keep the service.",
+    "notyet": "The client did not avoid payments, yet she was unable to keep the service."
+  },
+  {
+    "so": "The tenant broke rules, so he was unable to renew the lease.",
+    "yet": "The tenant broke rules, yet he was able to renew the lease.",
+    "notso": "The tenant did not break rules, so he was able to renew the lease.",
+    "notyet": "The tenant did not break rules, yet he was unable to renew the lease."
+  },
+  {
+    "so": "The member skipped votes, so she was unable to influence the decision.",
+    "yet": "The member skipped votes, yet she was able to influence the decision.",
+    "notso": "The member did not skip votes, so she was able to influence the decision.",
+    "notyet": "The member did not skip votes, yet she was unable to influence the decision."
+  },
+  {
+    "so": "The student avoided homework, so he was unable to pass the test.",
+    "yet": "The student avoided homework, yet he was able to pass the test.",
+    "notso": "The student did not avoid homework, so he was able to pass the test.",
+    "notyet": "The student did not avoid homework, yet he was unable to pass the test."
+  },
+  {
+    "so": "The worker skipped training, so he was unable to use the new tool.",
+    "yet": "The worker skipped training, yet he was able to use the new tool.",
+    "notso": "The worker did not skip training, so he was able to use the new tool.",
+    "notyet": "The worker did not skip training, yet he was unable to use the new tool."
+  },
+  {
+    "so": "The manager ignored reports, so she was unable to fix the problem.",
+    "yet": "The manager ignored reports, yet she was able to fix the problem.",
+    "notso": "The manager did not ignore reports, so she was able to fix the problem.",
+    "notyet": "The manager did not ignore reports, yet she was unable to fix the problem."
+  },
+  {
+    "so": "The analyst skipped data, so he was unable to forecast the market.",
+    "yet": "The analyst skipped data, yet he was able to forecast the market.",
+    "notso": "The analyst did not skip data, so he was able to forecast the market.",
+    "notyet": "The analyst did not skip data, yet he was unable to forecast the market."
+  },
+  {
+    "so": "The consultant missed meetings, so she was unable to guide the team.",
+    "yet": "The consultant missed meetings, yet she was able to guide the team.",
+    "notso": "The consultant did not miss meetings, so she was able to guide the team.",
+    "notyet": "The consultant did not miss meetings, yet she was unable to guide the team."
+  },
+  {
+    "so": "The intern ignored tasks, so he was unable to learn the process.",
+    "yet": "The intern ignored tasks, yet he was able to learn the process.",
+    "notso": "The intern did not ignore tasks, so he was able to learn the process.",
+    "notyet": "The intern did not ignore tasks, yet he was unable to learn the process."
+  },
+  {
+    "so": "The volunteer skipped duties, so she was unable to help the cause.",
+    "yet": "The volunteer skipped duties, yet she was able to help the cause.",
+    "notso": "The volunteer did not skip duties, so she was able to help the cause.",
+    "notyet": "The volunteer did not skip duties, yet she was unable to help the cause."
+  },
+  {
+    "so": "The officer avoided patrols, so he was unable to stop the theft.",
+    "yet": "The officer avoided patrols, yet he was able to stop the theft.",
+    "notso": "The officer did not avoid patrols, so he was able to stop the theft.",
+    "notyet": "The officer did not avoid patrols, yet he was unable to stop the theft."
+  },
+  {
+    "so": "The guard missed shifts, so he was unable to protect the gate.",
+    "yet": "The guard missed shifts, yet he was able to protect the gate.",
+    "notso": "The guard did not miss shifts, so he was able to protect the gate.",
+    "notyet": "The guard did not miss shifts, yet he was unable to protect the gate."
+  },
+  {
+    "so": "The janitor skipped cleaning, so he was unable to keep the hall tidy.",
+    "yet": "The janitor skipped cleaning, yet he was able to keep the hall tidy.",
+    "notso": "The janitor did not skip cleaning, so he was able to keep the hall tidy.",
+    "notyet": "The janitor did not skip cleaning, yet he was unable to keep the hall tidy."
+  },
+  {
+    "so": "The clerk ignored files, so she was unable to finish the records.",
+    "yet": "The clerk ignored files, yet she was able to finish the records.",
+    "notso": "The clerk did not ignore files, so she was able to finish the records.",
+    "notyet": "The clerk did not ignore files, yet she was unable to finish the records."
+  },
+  {
+    "so": "The librarian lost books, so he was unable to complete the archive.",
+    "yet": "The librarian lost books, yet he was able to complete the archive.",
+    "notso": "The librarian did not lose books, so he was able to complete the archive.",
+    "notyet": "The librarian did not lose books, yet he was unable to complete the archive."
+  },
+  {
+    "so": "The shopkeeper missed orders, so she was unable to satisfy customers.",
+    "yet": "The shopkeeper missed orders, yet she was able to satisfy customers.",
+    "notso": "The shopkeeper did not miss orders, so she was able to satisfy customers.",
+    "notyet": "The shopkeeper did not miss orders, yet she was unable to satisfy customers."
+  },
+  {
+    "so": "The seller ignored calls, so he was unable to close the deal.",
+    "yet": "The seller ignored calls, yet he was able to close the deal.",
+    "notso": "The seller did not ignore calls, so he was able to close the deal.",
+    "notyet": "The seller did not ignore calls, yet he was unable to close the deal."
+  },
+  {
+    "so": "The banker skipped audits, so he was unable to approve the loan.",
+    "yet": "The banker skipped audits, yet he was able to approve the loan.",
+    "notso": "The banker did not skip audits, so he was able to approve the loan.",
+    "notyet": "The banker did not skip audits, yet he was unable to approve the loan."
+  },
+  {
+    "so": "The broker avoided checks, so she was unable to finish the trade.",
+    "yet": "The broker avoided checks, yet she was able to finish the trade.",
+    "notso": "The broker did not avoid checks, so she was able to finish the trade.",
+    "notyet": "The broker did not avoid checks, yet she was unable to finish the trade."
+  },
+  {
+    "so": "The investor skipped research, so he was unable to pick the stock.",
+    "yet": "The investor skipped research, yet he was able to pick the stock.",
+    "notso": "The investor did not skip research, so he was able to pick the stock.",
+    "notyet": "The investor did not skip research, yet he was unable to pick the stock."
+  },
+  {
+    "so": "The trader missed updates, so she was unable to follow the market.",
+    "yet": "The trader missed updates, yet she was able to follow the market.",
+    "notso": "The trader did not miss updates, so she was able to follow the market.",
+    "notyet": "The trader did not miss updates, yet she was unable to follow the market."
+  },
+  {
+    "so": "The farmer ignored pests, so he was unable to protect the crops.",
+    "yet": "The farmer ignored pests, yet he was able to protect the crops.",
+    "notso": "The farmer did not ignore pests, so he was able to protect the crops.",
+    "notyet": "The farmer did not ignore pests, yet he was unable to protect the crops."
+  },
+  {
+    "so": "The builder skipped permits, so he was unable to finish the house.",
+    "yet": "The builder skipped permits, yet he was able to finish the house.",
+    "notso": "The builder did not skip permits, so he was able to finish the house.",
+    "notyet": "The builder did not skip permits, yet he was unable to finish the house."
+  },
+  {
+    "so": "The architect missed plans, so she was unable to start construction.",
+    "yet": "The architect missed plans, yet she was able to start construction.",
+    "notso": "The architect did not miss plans, so she was able to start construction.",
+    "notyet": "The architect did not miss plans, yet she was unable to start construction."
+  },
+  {
+    "so": "The mechanic skipped tests, so he was unable to repair the engine.",
+    "yet": "The mechanic skipped tests, yet he was able to repair the engine.",
+    "notso": "The mechanic did not skip tests, so he was able to repair the engine.",
+    "notyet": "The mechanic did not skip tests, yet he was unable to repair the engine."
+  },
+  {
+    "so": "The plumber avoided checks, so she was unable to fix the leak.",
+    "yet": "The plumber avoided checks, yet she was able to fix the leak.",
+    "notso": "The plumber did not avoid checks, so she was able to fix the leak.",
+    "notyet": "The plumber did not avoid checks, yet she was unable to fix the leak."
+  },
+  {
+    "so": "The electrician missed training, so he was unable to wire the house.",
+    "yet": "The electrician missed training, yet he was able to wire the house.",
+    "notso": "The electrician did not miss training, so he was able to wire the house.",
+    "notyet": "The electrician did not miss training, yet he was unable to wire the house."
+  },
+  {
+    "so": "The carpenter skipped sketches, so he was unable to build the table.",
+    "yet": "The carpenter skipped sketches, yet he was able to build the table.",
+    "notso": "The carpenter did not skip sketches, so he was able to build the table.",
+    "notyet": "The carpenter did not skip sketches, yet he was unable to build the table."
+  },
+  {
+    "so": "The mason avoided measures, so he was unable to lay the bricks.",
+    "yet": "The mason avoided measures, yet he was able to lay the bricks.",
+    "notso": "The mason did not avoid measures, so he was able to lay the bricks.",
+    "notyet": "The mason did not avoid measures, yet he was unable to lay the bricks."
+  },
+  {
+    "so": "The painter missed samples, so she was unable to match the color.",
+    "yet": "The painter missed samples, yet she was able to match the color.",
+    "notso": "The painter did not miss samples, so she was able to match the color.",
+    "notyet": "The painter did not miss samples, yet she was unable to match the color."
+  },
+  {
+    "so": "The tailor skipped fittings, so he was unable to sew the suit.",
+    "yet": "The tailor skipped fittings, yet he was able to sew the suit.",
+    "notso": "The tailor did not skip fittings, so he was able to sew the suit.",
+    "notyet": "The tailor did not skip fittings, yet he was unable to sew the suit."
+  },
+  {
+    "so": "The shoemaker missed patterns, so he was unable to craft the shoes.",
+    "yet": "The shoemaker missed patterns, yet he was able to craft the shoes.",
+    "notso": "The shoemaker did not miss patterns, so he was able to craft the shoes.",
+    "notyet": "The shoemaker did not miss patterns, yet he was unable to craft the shoes."
+  },
+  {
+    "so": "The baker skipped recipes, so she was unable to bake the cake.",
+    "yet": "The baker skipped recipes, yet she was able to bake the cake.",
+    "notso": "The baker did not skip recipes, so she was able to bake the cake.",
+    "notyet": "The baker did not skip recipes, yet she was unable to bake the cake."
+  },
+  {
+    "so": "The cook avoided spices, so he was unable to flavor the soup.",
+    "yet": "The cook avoided spices, yet he was able to flavor the soup.",
+    "notso": "The cook did not avoid spices, so he was able to flavor the soup.",
+    "notyet": "The cook did not avoid spices, yet he was unable to flavor the soup."
+  },
+  {
+    "so": "The waiter missed orders, so he was unable to serve the guests.",
+    "yet": "The waiter missed orders, yet he was able to serve the guests.",
+    "notso": "The waiter did not miss orders, so he was able to serve the guests.",
+    "notyet": "The waiter did not miss orders, yet he was unable to serve the guests."
+  },
+  {
+    "so": "The host skipped invites, so she was unable to gather the crowd.",
+    "yet": "The host skipped invites, yet she was able to gather the crowd.",
+    "notso": "The host did not skip invites, so she was able to gather the crowd.",
+    "notyet": "The host did not skip invites, yet she was unable to gather the crowd."
+  },
+  {
+    "so": "The guest ignored gifts, so he was unable to thank the hosts.",
+    "yet": "The guest ignored gifts, yet he was able to thank the hosts.",
+    "notso": "The guest did not ignore gifts, so he was able to thank the hosts.",
+    "notyet": "The guest did not ignore gifts, yet he was unable to thank the hosts."
+  },
+  {
+    "so": "The child skipped chores, so he was unable to get his reward.",
+    "yet": "The child skipped chores, yet he was able to get his reward.",
+    "notso": "The child did not skip chores, so he was able to get his reward.",
+    "notyet": "The child did not skip chores, yet he was unable to get his reward."
+  },
+  {
+    "so": "The parent avoided talks, so she was unable to guide her kids.",
+    "yet": "The parent avoided talks, yet she was able to guide her kids.",
+    "notso": "The parent did not avoid talks, so she was able to guide her kids.",
+    "notyet": "The parent did not avoid talks, yet she was unable to guide her kids."
+  },
+  {
+    "so": "The friend missed calls, so he was unable to meet his buddy.",
+    "yet": "The friend missed calls, yet he was able to meet his buddy.",
+    "notso": "The friend did not miss calls, so he was able to meet his buddy.",
+    "notyet": "The friend did not miss calls, yet he was unable to meet his buddy."
+  },
+  {
+    "so": "The neighbor skipped visits, so she was unable to know the news.",
+    "yet": "The neighbor skipped visits, yet she was able to know the news.",
+    "notso": "The neighbor did not skip visits, so she was able to know the news.",
+    "notyet": "The neighbor did not skip visits, yet she was unable to know the news."
+  },
+  {
+    "so": "The driver avoided signals, so he was unable to prevent the crash.",
+    "yet": "The driver avoided signals, yet he was able to prevent the crash.",
+    "notso": "The driver did not avoid signals, so he was able to prevent the crash.",
+    "notyet": "The driver did not avoid signals, yet he was unable to prevent the crash."
+  },
+  {
+    "so": "The rider missed brakes, so he was unable to stop the bike.",
+    "yet": "The rider missed brakes, yet he was able to stop the bike.",
+    "notso": "The rider did not miss brakes, so he was able to stop the bike.",
+    "notyet": "The rider did not miss brakes, yet he was unable to stop the bike."
+  },
+  {
+    "so": "The pilot skipped checks, so he was unable to fly the plane.",
+    "yet": "The pilot skipped checks, yet he was able to fly the plane.",
+    "notso": "The pilot did not skip checks, so he was able to fly the plane.",
+    "notyet": "The pilot did not skip checks, yet he was unable to fly the plane."
+  },
+  {
+    "so": "The sailor avoided maps, so he was unable to find the island.",
+    "yet": "The sailor avoided maps, yet he was able to find the island.",
+    "notso": "The sailor did not avoid maps, so he was able to find the island.",
+    "notyet": "The sailor did not avoid maps, yet he was unable to find the island."
+  },
+  {
+    "so": "The explorer missed guides, so she was unable to reach the peak.",
+    "yet": "The explorer missed guides, yet she was able to reach the peak.",
+    "notso": "The explorer did not miss guides, so she was able to reach the peak.",
+    "notyet": "The explorer did not miss guides, yet she was unable to reach the peak."
+  },
+  {
+    "so": "The tourist skipped plans, so he was unable to enjoy the trip.",
+    "yet": "The tourist skipped plans, yet he was able to enjoy the trip.",
+    "notso": "The tourist did not skip plans, so he was able to enjoy the trip.",
+    "notyet": "The tourist did not skip plans, yet he was unable to enjoy the trip."
+  },
+  {
+    "so": "The visitor ignored maps, so she was unable to find the museum.",
+    "yet": "The visitor ignored maps, yet she was able to find the museum.",
+    "notso": "The visitor did not ignore maps, so she was able to find the museum.",
+    "notyet": "The visitor did not ignore maps, yet she was unable to find the museum."
+  },
+  {
+    "so": "The student skipped revision, so he was unable to remember formulas.",
+    "yet": "The student skipped revision, yet he was able to remember formulas.",
+    "notso": "The student did not skip revision, so he was able to remember formulas.",
+    "notyet": "The student did not skip revision, yet he was unable to remember formulas."
+  },
+  {
+    "so": "The teacher ignored questions, so she was unable to clear doubts.",
+    "yet": "The teacher ignored questions, yet she was able to clear doubts.",
+    "notso": "The teacher did not ignore questions, so she was able to clear doubts.",
+    "notyet": "The teacher did not ignore questions, yet she was unable to clear doubts."
+  },
+  {
+    "so": "The scientist missed trials, so he was unable to prove the theory.",
+    "yet": "The scientist missed trials, yet he was able to prove the theory.",
+    "notso": "The scientist did not miss trials, so he was able to prove the theory.",
+    "notyet": "The scientist did not miss trials, yet he was unable to prove the theory."
+  },
+  {
+    "so": "The doctor skipped research, so she was unable to find the cure.",
+    "yet": "The doctor skipped research, yet she was able to find the cure.",
+    "notso": "The doctor did not skip research, so she was able to find the cure.",
+    "notyet": "The doctor did not skip research, yet she was unable to find the cure."
+  },
+  {
+    "so": "The engineer avoided notes, so he was unable to design the bridge.",
+    "yet": "The engineer avoided notes, yet he was able to design the bridge.",
+    "notso": "The engineer did not avoid notes, so he was able to design the bridge.",
+    "notyet": "The engineer did not avoid notes, yet he was unable to design the bridge."
+  },
+  {
+    "so": "The researcher skipped analysis, so she was unable to write the report.",
+    "yet": "The researcher skipped analysis, yet she was able to write the report.",
+    "notso": "The researcher did not skip analysis, so she was able to write the report.",
+    "notyet": "The researcher did not skip analysis, yet she was unable to write the report."
+  },
+  {
+    "so": "The author missed drafts, so he was unable to finish the book.",
+    "yet": "The author missed drafts, yet he was able to finish the book.",
+    "notso": "The author did not miss drafts, so he was able to finish the book.",
+    "notyet": "The author did not miss drafts, yet he was unable to finish the book."
+  },
+  {
+    "so": "The poet skipped rhymes, so she was unable to complete the poem.",
+    "yet": "The poet skipped rhymes, yet she was able to complete the poem.",
+    "notso": "The poet did not skip rhymes, so she was able to complete the poem.",
+    "notyet": "The poet did not skip rhymes, yet she was unable to complete the poem."
+  },
+  {
+    "so": "The singer avoided practice, so he was unable to hit the notes.",
+    "yet": "The singer avoided practice, yet he was able to hit the notes.",
+    "notso": "The singer did not avoid practice, so he was able to hit the notes.",
+    "notyet": "The singer did not avoid practice, yet he was unable to hit the notes."
+  },
+  {
+    "so": "The dancer missed rehearsals, so she was unable to perform well.",
+    "yet": "The dancer missed rehearsals, yet she was able to perform well.",
+    "notso": "The dancer did not miss rehearsals, so she was able to perform well.",
+    "notyet": "The dancer did not miss rehearsals, yet she was unable to perform well."
+  },
+  {
+    "so": "The actor skipped lines, so he was unable to deliver the scene.",
+    "yet": "The actor skipped lines, yet he was able to deliver the scene.",
+    "notso": "The actor did not skip lines, so he was able to deliver the scene.",
+    "notyet": "The actor did not skip lines, yet he was unable to deliver the scene."
+  },
+  {
+    "so": "The director avoided rehearsals, so she was unable to stage the play.",
+    "yet": "The director avoided rehearsals, yet she was able to stage the play.",
+    "notso": "The director did not avoid rehearsals, so she was able to stage the play.",
+    "notyet": "The director did not avoid rehearsals, yet she was unable to stage the play."
+  },
+  {
+    "so": "The producer missed schedules, so he was unable to fund the movie.",
+    "yet": "The producer missed schedules, yet he was able to fund the movie.",
+    "notso": "The producer did not miss schedules, so he was able to fund the movie.",
+    "notyet": "The producer did not miss schedules, yet he was unable to fund the movie."
+  },
+  {
+    "so": "The editor skipped reviews, so she was unable to refine the script.",
+    "yet": "The editor skipped reviews, yet she was able to refine the script.",
+    "notso": "The editor did not skip reviews, so she was able to refine the script.",
+    "notyet": "The editor did not skip reviews, yet she was unable to refine the script."
+  },
+  {
+    "so": "The journalist avoided facts, so he was unable to publish the article.",
+    "yet": "The journalist avoided facts, yet he was able to publish the article.",
+    "notso": "The journalist did not avoid facts, so he was able to publish the article.",
+    "notyet": "The journalist did not avoid facts, yet he was unable to publish the article."
+  },
+  {
+    "so": "The photographer missed shots, so she was unable to capture the event.",
+    "yet": "The photographer missed shots, yet she was able to capture the event.",
+    "notso": "The photographer did not miss shots, so she was able to capture the event.",
+    "notyet": "The photographer did not miss shots, yet she was unable to capture the event."
+  },
+  {
+    "so": "The painter skipped sketches, so he was unable to finish the mural.",
+    "yet": "The painter skipped sketches, yet he was able to finish the mural.",
+    "notso": "The painter did not skip sketches, so he was able to finish the mural.",
+    "notyet": "The painter did not skip sketches, yet he was unable to finish the mural."
+  },
+  {
+    "so": "The sculptor avoided models, so she was unable to carve the statue.",
+    "yet": "The sculptor avoided models, yet she was able to carve the statue.",
+    "notso": "The sculptor did not avoid models, so she was able to carve the statue.",
+    "notyet": "The sculptor did not avoid models, yet she was unable to carve the statue."
+  },
+  {
+    "so": "The gamer skipped tutorials, so he was unable to play the game.",
+    "yet": "The gamer skipped tutorials, yet he was able to play the game.",
+    "notso": "The gamer did not skip tutorials, so he was able to play the game.",
+    "notyet": "The gamer did not skip tutorials, yet he was unable to play the game."
+  },
+  {
+    "so": "The coder avoided debugging, so she was unable to fix the bug.",
+    "yet": "The coder avoided debugging, yet she was able to fix the bug.",
+    "notso": "The coder did not avoid debugging, so she was able to fix the bug.",
+    "notyet": "The coder did not avoid debugging, yet she was unable to fix the bug."
+  },
+  {
+    "so": "The hacker missed clues, so he was unable to break the code.",
+    "yet": "The hacker missed clues, yet he was able to break the code.",
+    "notso": "The hacker did not miss clues, so he was able to break the code.",
+    "notyet": "The hacker did not miss clues, yet he was unable to break the code."
+  },
+  {
+    "so": "The tester skipped cases, so she was unable to find the bug.",
+    "yet": "The tester skipped cases, yet she was able to find the bug.",
+    "notso": "The tester did not skip cases, so she was able to find the bug.",
+    "notyet": "The tester did not skip cases, yet she was unable to find the bug."
+  },
+  {
+    "so": "The designer avoided layouts, so he was unable to finish the project.",
+    "yet": "The designer avoided layouts, yet he was able to finish the project.",
+    "notso": "The designer did not avoid layouts, so he was able to finish the project.",
+    "notyet": "The designer did not avoid layouts, yet he was unable to finish the project."
+  },
+  {
+    "so": "The artist missed deadlines, so she was unable to submit the work.",
+    "yet": "The artist missed deadlines, yet she was able to submit the work.",
+    "notso": "The artist did not miss deadlines, so she was able to submit the work.",
+    "notyet": "The artist did not miss deadlines, yet she was unable to submit the work."
+  },
+  {
+    "so": "The influencer skipped content, so he was unable to grow followers.",
+    "yet": "The influencer skipped content, yet he was able to grow followers.",
+    "notso": "The influencer did not skip content, so he was able to grow followers.",
+    "notyet": "The influencer did not skip content, yet he was unable to grow followers."
+  },
+  {
+    "so": "The streamer ignored chats, so she was unable to engage viewers.",
+    "yet": "The streamer ignored chats, yet she was able to engage viewers.",
+    "notso": "The streamer did not ignore chats, so she was able to engage viewers.",
+    "notyet": "The streamer did not ignore chats, yet she was unable to engage viewers."
+  }
+]

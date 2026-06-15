@@ -1,0 +1,182 @@
+[
+  {
+    "so": "He skips practice, so he was unable to score the goal.",
+    "yet": "He skips practice, yet he was able to score the goal.",
+    "notso": "He does not skip practice, so he was able to score the goal.",
+    "notyet": "He does not skip practice, yet he was unable to score the goal."
+  },
+  {
+    "so": "She breaks rules, so she was unable to join the team.",
+    "yet": "She breaks rules, yet she was able to join the team.",
+    "notso": "She does not break rules, so she was able to join the team.",
+    "notyet": "She does not break rules, yet she was unable to join the team."
+  },
+  {
+    "so": "They insult others, so they were unable to gain support.",
+    "yet": "They insult others, yet they were able to gain support.",
+    "notso": "They do not insult others, so they were able to gain support.",
+    "notyet": "They do not insult others, yet they were unable to gain support."
+  },
+  {
+    "so": "He procrastinates often, so he was unable to meet the deadline.",
+    "yet": "He procrastinates often, yet he was able to meet the deadline.",
+    "notso": "He did not  procrastinate often, so he was able to meet the deadline.",
+    "notyet": "He did not procrastinate often, yet he was unable to meet the deadline."
+  },
+  {
+    "so": "She ignores advice, so she was unable to solve the problem.",
+    "yet": "She ignores advice, yet she was able to solve the problem.",
+    "notso": "She does not ignore advice, so she was able to solve the problem.",
+    "notyet": "She does not ignore advice, yet she was unable to solve the problem."
+  },
+  {
+    "so": "They waste resources, so they were unable to finish the project.",
+    "yet": "They waste resources, yet they were able to finish the project.",
+    "notso": "They did not waste resources, so they were able to finish the project.",
+    "notyet": "They did not waste resources, yet they were unable to finish the project."
+  },
+  {
+    "so": "He skips meetings, so he was unable to lead the discussion.",
+    "yet": "He skips meetings, yet he was able to lead the discussion.",
+    "notso": "He did not skip meetings, so he was able to lead the discussion.",
+    "notyet": "He did not skip meetings, yet he was unable to lead the discussion."
+  },
+  {
+    "so": "She spreads rumors, so she was unable to earn their trust.",
+    "yet": "She spreads rumors, yet she was able to earn their trust.",
+    "notso": "She did not spread rumors, so she was able to earn their trust.",
+    "notyet": "She did not spread rumors, yet she was unable to earn their trust."
+  },
+  {
+    "so": "They neglect tasks, so they were unable to pass the review.",
+    "yet": "They neglect tasks, yet they were able to pass the review.",
+    "notso": "They did not neglect tasks, so they were able to pass the review.",
+    "notyet": "They did not neglect tasks, yet they were unable to pass the review."
+  },
+  {
+    "so": "He disrespects rules, so he was unable to enter the contest.",
+    "yet": "He disrespects rules, yet he was able to enter the contest.",
+    "notso": "He did not disrespects rules, so he was able to enter the contest.",
+    "notyet": "He did not disrespects rules, yet he was unable to enter the contest."
+  },
+  {
+    "so": "The student skipped lectures, so she was unable to pass the exam.",
+    "yet": "The student skipped lectures, yet she was able to pass the exam.",
+    "notso": "The student did not skip lectures, so she was able to pass the exam.",
+    "notyet": "The student did not skip lectures, yet she was unable to pass the exam."
+  },
+  {
+    "so": "The manager ignored feedback, so he was unable to improve the workflow.",
+    "yet": "The manager ignored feedback, yet he was able to improve the workflow.",
+    "notso": "The manager did not ignore feedback, so he was able to improve the workflow.",
+    "notyet": "The manager did not ignore feedback, yet he was unable to improve the workflow."
+  },
+  {
+    "so": "The child threw tantrums, so he was unable to make new friends.",
+    "yet": "The child threw tantrums, yet he was able to make new friends.",
+    "notso": "The child does not throw tantrums, so he was able to make new friends.",
+    "notyet": "The child does not throw, yet he was unable to make new friends."
+  },
+  {
+    "so": "The company mismanaged funds, so it was unable to stay in business.",
+    "yet": "The company mismanaged funds, yet it was able to stay in business.",
+    "notso": "The company did not mismanage funds, so it was able to stay in business.",
+    "notyet": "The company did not mismanage funds, yet it was unable to stay in business."
+  },
+  {
+    "so": "The athlete missed training, so she was unable to qualify for nationals.",
+    "yet": "The athlete missed training, yet she was able to qualify for nationals.",
+    "notso": "The athlete did not miss training, so she was able to qualify for nationals.",
+    "notyet": "The athlete did not miss training, yet she was unable to qualify for nationals."
+  },
+  {
+    "so": "The intern failed deadlines, so he was unable to secure a full-time job.",
+    "yet": "The intern failed deadlines, yet he was able to secure a full-time job.",
+    "notso": "The intern did not fail deadlines, so he was able to secure a full-time job.",
+    "notyet": "The intern did not fail deadlines, yet he was unable to secure a full-time job."
+  },
+  {
+    "so": "The speaker mumbled constantly, so she was unable to engage the audience.",
+    "yet": "The speaker mumbled constantly, yet she was able to engage the audience.",
+    "notso": "The speaker did not mumble constantly, so she was able to engage the audience.",
+    "notyet": "The speaker did not mumble constantly, yet she was unable to engage the audience."
+  },
+  {
+    "so": "The driver broke traffic laws, so he was unable to keep his license.",
+    "yet": "The driver broke traffic laws, yet he was able to keep his license.",
+    "notso": "The driver did not break traffic laws, so he was able to keep his license.",
+    "notyet": "The driver did not break traffic laws, yet he was unable to keep his license."
+  },
+  {
+    "so": "The artist ignored guidelines, so she was unable to win the commission.",
+    "yet": "The artist ignored guidelines, yet she was able to win the commission.",
+    "notso": "The artist did not ignore guidelines, so she was able to win the commission.",
+    "notyet": "The artist did not ignore guidelines, yet she was unable to win the commission."
+  },
+  {
+    "so": "The developer introduced bugs, so he was unable to deploy the update.",
+    "yet": "The developer introduced bugs, yet he was able to deploy the update.",
+    "notso": "The developer did not introduce bugs, so he was able to deploy the update.",
+    "notyet": "The developer did not introduce bugs, yet he was unble to deploy the update."
+  },
+  {
+    "so": "The dog barked all night, so it was unable to rest during the day.",
+    "yet": "The dog barked all night, yet it was able to rest during the day.",
+    "notso": "The dog did not bark all night, so it was able to rest during the day.",
+    "notyet": "The dog did not bark all night, yet it was unable to rest during the day."
+  },
+  {
+    "so": "The cat avoided food, so it was unable to gain any weight.",
+    "yet": "The cat avoided food, yet it was able to gain any weight.",
+    "notso": "The cat did not avoid food, so it was able to gain any weight.",
+    "notyet": "The cat did not avoid food, yet it was unable to gain any weight."
+  },
+  {
+    "so": "The lion ignored injuries, so it was unable to hunt the prey.",
+    "yet": "The lion ignored injuries, yet it was able to hunt the prey.",
+    "notso": "The lion did not ignore injuries, so it was able to hunt the prey.",
+    "notyet": "The lion did not ignore injuries, yet it was unable to hunt the prey."
+  },
+  {
+    "so": "The nonprofit misused donations, so it was unable to fund the event.",
+    "yet": "The nonprofit misused donations, yet it was able to fund the event.",
+    "notso": "The nonprofit  did not misuse donations, so it was able to fund the event.",
+    "notyet": "The nonprofit did not misuse donations, yet it was unable to fund the event."
+  },
+  {
+    "so": "The startup ignored warnings, so it was unable to secure investors.",
+    "yet": "The startup ignored warnings, yet it was able to secure investors.",
+    "notso": "The startup did not ignore warnings, so it was able to secure investors.",
+    "notyet": "The startup did not ignore warnings, yet it was unable to secure investors."
+  },
+  {
+    "so": "The corporation polluted rivers, so it was unable to win approval.",
+    "yet": "The corporation polluted rivers, yet it was able to win approval.",
+    "notso": "The corporation did not pollute rivers, so it was able to win approval.",
+    "notyet": "The corporation did not pollute rivers, yet it was unable to win approval."
+  },
+  {
+    "so": "The country violated treaties, so it was unable to join the alliance.",
+    "yet": "The country violated treaties, yet it was able to join the alliance.",
+    "notso": "The country did not violate treaties, so it was able to join the alliance.",
+    "notyet": "The country did not violate treaties, yet it was unable to join the alliance."
+  },
+  {
+    "so": "The nation censored media, so it was unable to gain global trust.",
+    "yet": "The nation censored media, yet it was able to gain global trust.",
+    "notso": "The nation did not censor media, so it was able to gain global trust.",
+    "notyet": "The nation did not censor media, yet it was unable to gain global trust."
+  },
+  {
+    "so": "The region neglected safety, so it was unable to host the games.",
+    "yet": "The region neglected safety, yet it was able to host the games.",
+    "notso": "The region did not neglect safety, so it was able to host the games.",
+    "notyet": "The region did not neglect safety, yet it was unable to host the games."
+  },
+  {
+    "so": "The government spread propaganda, so it was unable to maintain peace.",
+    "yet": "The government spread propaganda, yet it was able to maintain peace.",
+    "notso": "The government did not spread propaganda, so it was able to maintain peace.",
+    "notyet": "The government did not spread propaganda, yet it was unable to maintain peace."
+  }
+]
